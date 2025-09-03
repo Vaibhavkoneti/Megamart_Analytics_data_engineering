@@ -1,0 +1,32 @@
+[0m11:24:10.513901 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F82B6E8FB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F82B43A1E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F82B43B680>]}
+
+
+============================== 11:24:10.518559 | 0f688792-af0f-4d9a-8089-27ab8e78054c ==============================
+[0m11:24:10.518559 [info ] [MainThread]: Running with dbt=1.10.10
+[0m11:24:10.519531 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt init', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\vaibh\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m11:24:39.789283 [debug] [MainThread]: Starter project path: D:\Courses\dbt\dbt_project_2\dbt_project_2_folder\.venv\Lib\site-packages\dbt\include\starter_project
+[0m11:24:39.806368 [info ] [MainThread]: 
+Your new dbt project "Megamart_analytics_dev" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:24:39.807374 [info ] [MainThread]: Setting up your profile.
+[0m11:24:44.431232 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m11:24:44.431232 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m11:24:44.431232 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m11:27:15.434226 [info ] [MainThread]: Profile Megamart_analytics_dev written to C:\Users\vaibh\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:27:15.437548 [debug] [MainThread]: Command `dbt init` succeeded at 11:27:15.434226 after 185.15 seconds
+[0m11:27:15.437548 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F83ECA97F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F83EC4C380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F82B204EC0>]}
+[0m11:27:15.438552 [debug] [MainThread]: Flushing usage events
+[0m11:27:16.422998 [debug] [MainThread]: An error was encountered while trying to flush usage events

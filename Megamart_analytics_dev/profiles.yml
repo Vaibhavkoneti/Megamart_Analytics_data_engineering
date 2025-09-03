@@ -1,0 +1,12 @@
+Megamart_analytics_dev:
+  outputs:
+    dev:
+      catalog: megamart_retail_dev
+      host: dbc-5f4a706d-faab.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/ac56ca2005f1c128
+      schema: default
+      threads: 1
+      token: dapida4c00ebfaef822516b734cd0375bb21
+      type: databricks
+  target: dev
+
