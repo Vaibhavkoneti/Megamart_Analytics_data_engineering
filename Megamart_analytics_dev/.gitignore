@@ -2,3 +2,4 @@
 target/
 dbt_packages/
 logs/
+"Megamart_analytics_dev/profiles.yml" 
