@@ -6,7 +6,7 @@ Megamart_analytics_dev:
       http_path: your_http_path
       schema: default
       threads: 1
-      token: dapida4c00ebfaef822516b734cd0375bb21
+      token: add_token_here
       type: databricks
     prod:
       catalog: megamart_retail_prod
@@ -14,7 +14,7 @@ Megamart_analytics_dev:
       http_path:  your_http_path
       schema: default
       threads: 1
-      token: dapida4c00ebfaef822516b734cd0375bb21
+      token: add_token_here
       type: databricks
   target: dev
 
